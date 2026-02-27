@@ -14,6 +14,17 @@
 </p>
 
 ---
+## 📑 Table of Contents
+
+- [Project Vision](#project-vision)
+- [What This Toolkit Includes](#what-this-toolkit-includes)
+- [Project Structure](#project-structure)
+- [Open Source Contribution](#open-source-contribution)
+- [Maintainer](#maintainer)
+- [License](#license)
+
+---
+
 An open-source initiative designed to support Saudi school leaders with practical administrative tools, AI integration guides, supervision templates, and structured management resources.
 
 ---
