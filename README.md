@@ -32,7 +32,16 @@ This project promotes responsible and structured use of Artificial Intelligence 
 - Educational innovation initiatives
 
 ---
+## 📂 Project Structure
 
+### 🗂 Templates
+- [Attendance Policy Notice](templates/attendance-policy-notice.md)
+- [Break Supervision Template](templates/break-supervision-template.md)
+
+### 📜 Policies
+- [AI Usage Policy](policies/ai-usage-policy.md)
+
+---
 ## 🌍 Open Source Contribution
 
 This repository is open for collaboration.  
