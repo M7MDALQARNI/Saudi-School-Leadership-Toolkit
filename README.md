@@ -1,5 +1,19 @@
 # Saudi School Leadership Toolkit 🇸🇦
+<p align="center">
+  <strong>🇸🇦 Empowering Saudi School Leadership Through Structured Innovation</strong>
+</p>
 
+<p align="center">
+  Practical templates • Governance policies • AI-ready school management tools
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Open%20Source-Yes-brightgreen" />
+  <img src="https://img.shields.io/badge/License-MIT-blue" />
+  <img src="https://img.shields.io/badge/Education-Saudi%20Arabia-success" />
+</p>
+
+---
 An open-source initiative designed to support Saudi school leaders with practical administrative tools, AI integration guides, supervision templates, and structured management resources.
 
 ---
